@@ -1,26 +1,46 @@
-@import "tailwindcss";
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000;
+  overflow-x: hidden;
+}
+
+.font-alexandria { font-family: var(--font-alexandria), sans-serif; }
+.font-inter { font-family: var(--font-inter), sans-serif; } */
+
+
+@import "tailwindcss";
+
+@theme {
+  /* Breakpoints */
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+
+  --font-alexandria: "Alexandria", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  
+  /* Custom Colors (Optional) */
+  --color-brand-green: #9DFF3A;
+  --color-gray-dark: #0F0F0F;
+}
+
+/* Reset settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: var(--font-alexandria);
 }

@@ -1,0 +1,195 @@
+{
+  "navbar": {
+    "logo": {
+      "text": "NeoFi",
+      "image": "/Vector.svg"
+    },
+    "navLinks": [
+      { "id": 1, "label": "Home", "href": "/", "isActive": true },
+      { "id": 2, "label": "Features", "href": "#", "isActive": false },
+      { "id": 3, "label": "Testimonial", "href": "#", "isActive": false },
+      { "id": 4, "label": "FAQ", "href": "#", "isActive": false }
+    ],
+    "auth": {
+      "login": { "label": "Log in", "href": "/login" },
+      "cta": { "label": "Try For Free", "href": "#" }
+    },
+    "icons": {
+      "mobileMenu": "/Text input.svg"
+    }
+  },
+   "hero": {
+    "badge": "Decentralised",
+    "title": "Revolutionizing \n Web3 Finance",
+    "description": "Secure, scalable, and decentralized solutions for your digital assets—experience the future of financial freedom.",
+    "buttons": {
+      "primary": { "label": "Get Started", "href": "#" },
+      "secondary": { "label": "Watch video", "icon": "/mdi_play.svg" }
+    },
+    "image": "/hero.jpeg"
+  },
+  
+  "brands": {
+    "title": "Satisfied partners",
+    "logos": [
+      { "id": 1, "src": "/Frame.svg", "alt": "Partner 1", "mW": "97px", "mH": "23.248px", "dW": "129px", "dH": "32px" },
+      { "id": 2, "src": "/Frame (1).svg", "alt": "Partner 2", "mW": "96px", "mH": "23.631px", "dW": "130px", "dH": "32px" },
+      { "id": 3, "src": "/Frame (2).svg", "alt": "Partner 3", "mW": "97px", "mH": "23.515px", "dW": "131px", "dH": "32px" },
+      { "id": 4, "src": "/Frame (3).svg", "alt": "Partner 4", "mW": "88px", "mH": "21.496px", "dW": "132px", "dH": "32px" },
+      { "id": 5, "src": "/Frame (5).svg", "alt": "Partner 5", "mW": "88px", "mH": "21.333px", "dW": "131px", "dH": "32px" }
+    ]
+  },
+  
+  "features": {
+    "badge": "Features",
+    "title": " Future Breakdown ",
+    "subtitle": "Secure, scalable, and decentralized solutions for your digital assets—experience the future of financial freedom.",
+    "list": [
+      {
+        "icon": "/hugeicons_blockchain-04.svg",
+        "title": "Scalability",
+        "desc": "Adapt and grow, no matter the demand on grow"
+      },
+      {
+        "icon": "/Scale.svg",
+        "title": "Decentralisation",
+        "desc": "Decentralization. Web3 aims to move away from the centralized"
+      },
+      {
+        "icon": "/Icons.svg",
+        "title": "Connectivity",
+        "desc": "computers will be able to understand information similarly to humans"
+      }
+    ]
+  },
+
+  "statistics": {
+    "badge": "Statistics",
+    "title": "Completely Leverage Product",
+    "subtitle": "Leading the way in blockchain innovation, we are redefining how the world connects, secures, and transacts, bringing a new era of decentralized technology.",
+    "statsList": [
+      { "value": "2M+", "label": "users" },
+      { "value": "500k+", "label": "Transactions" },
+      { "value": "35+", "label": "Countries" }
+    ]
+  },
+
+  "moreFeatures": {
+    "badge": "Feature",
+    "title": "The Future Of Blockchain Technology",
+    "subtitle": "Leading the way in blockchain innovation, we are redefining how the world connects, secures, and transacts, bringing a new era of decentralized technology.",
+    "list": [
+      {
+        "icon": "/hugeicons_flow-connection.svg",
+        "title": "Connectivity and ubiquity",
+        "desc": "Connectivity and Ubiquity. The focal points of Web 3.0 emphasize connectivity and ubiquity, ensuring seamless interactions between users and devices within"
+      },
+      {
+        "icon": "/material-symbols_security.svg",
+        "title": "Secure Transaction",
+        "desc": "Ensuring every transaction is protected with cutting-edge security, giving you the confidence to exchange, invest, and grow in a safe and trusted environment."
+      },
+      {
+        "icon": "/hugeicons_blockchain-02.svg",
+        "title": "Blockchain and decentralization",
+        "desc": "Most important of all, the assurance of blockchain and decentralization helps in encouraging communication between software and browser plugins."
+      }
+    ]
+  },
+
+  "testimonials": {
+    "badge": "Testimonial",
+    "title": "Trusted by Innovators",
+    "subtitle": "Secure your digital assets with the peace of mind that comes from knowing you are protected by the best technology in the blockchain space.",
+    "row1": [
+      { "name": "Kathryn Murphy", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" },
+      { "name": "Eleanor Pena", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" },
+      { "name": "Darrell Steward", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" },
+      { "name": "Bessie Cooper", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" }
+    ],
+    "row2": [
+      { "name": "Jerome Bell", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" },
+      { "name": "Guy Hawkins", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" },
+      { "name": "Jerome Bell", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" },
+      { "name": "Kathryn Murphy", "role": "Co-founder", "text": "“AI streamlines international client coordination by scheduling emails for optimal inbox timing.”", "avatar": "/Ellipse 18.svg" }
+    ]
+  },
+
+  "faq": {
+    "badge": "FAQ",
+    "title": "Get Answers To Common Questions",
+    "subtitle": "From basics to advanced topics, find everything you need to know right here. Let us help you simplify the process and find the clarity you're looking",
+    "questions": [
+      { 
+          "question": "What is NexoFi, and how does it work?",
+          "answer": "NexoFi is a decentralized financial platform that uses advanced blockchain technology to provide secure, transparent, and efficient asset management for all users."
+      },
+      { 
+          "question": "How is blockchain related to cryptocurrency?",
+          "answer": "Blockchain is the distributed ledger technology that records all cryptocurrency transactions, ensuring security and decentralization without the need for a central bank."
+      },
+      { 
+          "question": "Is Blockchain technology secure?",
+          "answer": "Yes, its cryptographic nature and decentralized consensus mechanisms make it one of the most secure ways to store and transfer digital data today."
+      },
+      { 
+          "question": "How does blockchain enhance security?",
+          "answer": "By removing single points of failure and using immutable records, blockchain prevents unauthorized changes and ensures data integrity."
+      },
+      { 
+          "question": "Can blockchain be hacked?",
+          "answer": "While no system is 100% immune, hacking a decentralized blockchain requires enormous computing power (51% attack), making it practically impossible for major networks."
+      },
+      { 
+          "question": "How can i implement blockchain in my industry?",
+          "answer": "Blockchain can be used for supply chain tracking, smart contracts in legal/real estate, and secure identity management across various sectors."
+      }
+    ]
+  },
+  
+  "cta": {
+    "badge": "Revolutionary",
+    "title": "Enhance Your Design Workflow With Seamless Landing Pages",
+    "subtitle": "Join a thriving community committed to safeguarding digital assets, empowering your financial journey with trust, innovation, and security",
+    "buttonText": "Get Started"
+  },
+
+  "footer": {
+    "brandName": "NeoFi",
+    "sections": [
+      {
+        "title": "Quick links",
+        "links": [
+          { "label": "Home", "href": "#" },
+          { "label": "Features", "href": "#" },
+          { "label": "Community", "href": "#" },
+          { "label": "Support", "href": "#" }
+        ]
+      },
+      {
+        "title": "Help",
+        "links": [
+          { "label": "Help Centre", "href": "#" },
+          { "label": "FAQ", "href": "#" },
+          { "label": "Forum", "href": "#" }
+        ]
+      },
+      {
+        "title": "Social Media",
+        "links": [
+          { "label": "Facebook", "href": "#" },
+          { "label": "Instagram", "href": "#" },
+          { "label": "LinkedIn", "href": "#" }
+        ]
+      }
+    ],
+    "mailingList": {
+      "title": "Join our mailing list for updates",
+      "placeholder": "Your email address"
+    },
+    "copyright": "© 2025. All rights reserved."
+  }
+
+
+
+}
